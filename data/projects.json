@@ -1,12 +1,31 @@
 {
   "projects": [
     {
+      "title": "→ bayeux tapestry recontextualised",
+      "year": "2026",
+      "summary": "within a show at the british museum, exploring recontextualisations of a piece of media that rewrote a story itself.",
+      "href": "https://tomaswallage.github.io/NELT_CIJ_Investigation/",
+      "thumbnail": "./data/thumbnails/hostile-environments-thumbnail.mp4",
+      "thumbnailAspectRatio": "1.899864682",
+      "featured": true
+    },
+    {
+      "title": "→ what is this?",
+      "year": "2026",
+      "summary": "within a show at the british museum, a question asked, to engage and encourage criticality from viewers, and a critique of the colonial and imperial institutional methods of taxonomy, cataloguing and archiving.",
+      "href": "https://tomaswallage.github.io/NELT_CIJ_Investigation/",
+      "thumbnail": "./data/thumbnails/hostile-environments-thumbnail.mp4",
+      "thumbnailAspectRatio": "1.899864682",
+      "featured": true
+    },
+    {
       "title": "→ hostile environments",
       "year": "2026",
       "summary": "investigating the ‘hostile environment’ online, and how right-wing networks manufacture false narratives",
       "href": "https://tomaswallage.github.io/NELT_CIJ_Investigation/",
       "thumbnail": "./data/thumbnails/hostile-environments-thumbnail.mp4",
-      "thumbnailAspectRatio": "1.899864682"
+      "thumbnailAspectRatio": "1.899864682",
+      "featured": true
     },
     {
       "title": "→ noisy infrastructures?",

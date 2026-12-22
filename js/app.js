@@ -3,10 +3,12 @@ import { runAsciiPreloader } from "./core/preloader.js";
 import { createLandingPage } from "./pages/landing.js";
 import { createProjectsPage } from "./pages/projects.js";
 import { createAboutPage } from "./pages/about.js";
+import { createArchivePage } from "./pages/archive.js";
 
 const factories = {
   landing: createLandingPage,
   projects: createProjectsPage,
+  archive: createArchivePage,
   about: createAboutPage
 };
 

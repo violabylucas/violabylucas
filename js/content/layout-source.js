@@ -20,13 +20,13 @@ function tokensToWrappedLines(tokens, maxWidth) {
     }
 
     const length = tokenLength(token);
-    const needsSpace = width > 0 ? 1 : 0;
+    const needsSpace = width > 0 && !token.glue ? 1 : 0;
 
-    if (width > 0 && width + needsSpace + length > maxWidth) {
+    if (!token.glue && width > 0 && width + needsSpace + length > maxWidth) {
       pushCurrent();
     }
 
-    if (width > 0) {
+    if (width > 0 && needsSpace) {
       current.push({ type: "space", text: " " });
       width += 1;
     }
@@ -104,6 +104,7 @@ export function layoutContent(blocks, cols, rows, options = {}) {
           text: segment.text,
           href: segment.href || "",
           target: segment.target || "",
+          project: segment.project || "",
           weight: block.tag === "H1" ? "700" : "400"
         });
       }
