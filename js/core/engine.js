@@ -106,7 +106,14 @@ export function createEngine(options = {}) {
     if (typeof config.overlay === "function") {
       config.overlay(state, input, buffer, config.context);
     }
-
+    
+    const neededRows = config.context.contentRows || state.rows;
+if (neededRows > state.rows) {
+  const targetPx = `${Math.ceil(neededRows * metrics.lineHeight)}px`;
+  if (element.style.minHeight !== targetPx) element.style.minHeight = targetPx;
+} else if (element.style.minHeight) {
+  element.style.minHeight = "";
+}
     renderer.render(state, buffer);
     runtime.frame += 1;
     runtime.animationId = requestAnimationFrame(tick);
